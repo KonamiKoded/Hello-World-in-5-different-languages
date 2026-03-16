@@ -1,0 +1,5 @@
+echo "Hello, World!"
+python3 -c 'print("Hello, World!")'
+./hello
+go run helloworld.go
+node helloworld.js
